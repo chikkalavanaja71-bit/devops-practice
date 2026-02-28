@@ -1,0 +1,4 @@
+vm size
+vm value
+vm storage
+This should work
